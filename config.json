@@ -1,0 +1,57 @@
+{
+  "_comment": "Uptime Sentinel — sample configuration. Copy this to config.json and edit.",
+
+  "check_interval_seconds": 60,
+  "failure_threshold": 3,
+  "alert_cooldown_seconds": 300,
+
+  "services": [
+    {
+      "name": "Google",
+      "type": "http",
+      "target": "https://www.google.com"
+    },
+    {
+      "name": "GitHub",
+      "type": "http",
+      "target": "https://github.com"
+    },
+    {
+      "name": "My API",
+      "type": "http",
+      "target": "https://jsonplaceholder.typicode.com/posts/1"
+    },
+    {
+      "name": "Cloudflare DNS",
+      "type": "ping",
+      "target": "1.1.1.1"
+    },
+    {
+      "name": "Google DNS",
+      "type": "ping",
+      "target": "8.8.8.8"
+    },
+    {
+      "name": "Test Fail",
+      "type": "http",
+      "target": "https://thissitedoesnotexist123.com"
+    }
+    
+  ],
+
+  "alerts": {
+    "enabled": true,
+
+    "telegram": {
+      "enabled": true,
+      "_comment": "Set enabled=true and fill in your bot_token + chat_id",
+      "bot_token": "8548574619:AAGNc7tMgEqRcnnd33wI2riLnudT4z-shKU",
+      "chat_id": "7270822304"
+    }
+  },
+
+  "dashboard": {
+    "enabled": true,
+    "port": 5000
+  }
+}

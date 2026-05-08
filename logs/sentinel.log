@@ -1,0 +1,467 @@
+2026-05-04 00:16:37,462 [INFO] sentinel.main: ============================================================
+2026-05-04 00:16:37,462 [INFO] sentinel.main:   Uptime Sentinel starting up
+2026-05-04 00:16:37,462 [INFO] sentinel.main: ============================================================
+2026-05-04 00:16:37,491 [INFO] sentinel.database: Database ready at: uptime_sentinel.db
+2026-05-04 00:16:37,492 [WARNING] sentinel.alerts: AlertManager: no active alert channels configured. Alerts will be logged only.
+2026-05-04 00:16:37,492 [INFO] sentinel.monitor: ServiceMonitor initialised with 5 service(s), threshold=3, cooldown=300s
+2026-05-04 00:16:37,630 [INFO] sentinel.main: Scheduling checks every 60 seconds for 5 service(s).
+2026-05-04 00:16:42,698 [INFO] sentinel.monitor: Service Google DNS failed (1/3); not yet alerting.
+2026-05-06 23:09:36,745 [INFO] sentinel.main: ============================================================
+2026-05-06 23:09:36,746 [INFO] sentinel.main:   Uptime Sentinel starting up
+2026-05-06 23:09:36,747 [INFO] sentinel.main: ============================================================
+2026-05-06 23:09:36,782 [INFO] sentinel.database: Database ready at: uptime_sentinel.db
+2026-05-06 23:09:36,783 [WARNING] sentinel.alerts: AlertManager: no active alert channels configured. Alerts will be logged only.
+2026-05-06 23:09:36,784 [INFO] sentinel.monitor: ServiceMonitor initialised with 5 service(s), threshold=3, cooldown=300s
+2026-05-06 23:09:36,930 [INFO] sentinel.main: Scheduling checks every 60 seconds for 5 service(s).
+2026-05-06 23:09:38,026 [INFO] sentinel.main: Flask dashboard running at http://0.0.0.0:5000
+2026-05-06 23:09:38,057 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.68.105:5000
+2026-05-06 23:09:38,058 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-05-06 23:11:15,274 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:11:15] "GET / HTTP/1.1" 200 -
+2026-05-06 23:11:15,311 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:11:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:11:15,537 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:11:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-05-06 23:11:30,610 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:11:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:11:45,296 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:11:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:12:00,612 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:12:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:12:15,972 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:12:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:12:30,611 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:12:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:12:45,606 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:12:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:13:00,294 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:13:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:13:15,607 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:13:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:13:30,292 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:13:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:13:45,613 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:13:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:14:00,293 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:14:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:14:15,614 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:14:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:14:30,295 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:14:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:14:45,605 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:14:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:15:00,291 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:15:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:15:15,603 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:15:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:15:30,290 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:15:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:15:45,613 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:15:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:16:00,300 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:16:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:16:15,604 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:16:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:16:30,299 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:16:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:16:45,608 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:16:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:17:00,297 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:17:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:17:15,627 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:17:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:17:30,291 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:17:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:17:45,607 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:17:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:18:00,301 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:18:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:18:15,609 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:18:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:18:30,290 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:18:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:18:45,602 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:18:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:19:00,292 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:19:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:19:15,604 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:19:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:19:30,294 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:19:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:19:45,602 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:19:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:20:00,293 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:20:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:20:15,603 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:20:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:20:30,295 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:20:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:20:45,612 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:20:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:21:00,288 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:21:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:21:15,609 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:21:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:21:30,297 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:21:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:21:45,608 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:21:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:22:00,296 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:22:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:22:15,615 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:22:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:22:30,291 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:22:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:22:45,602 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:22:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:23:00,289 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:23:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:23:15,607 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:23:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:23:30,299 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:23:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:23:45,617 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:23:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:24:00,292 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:24:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:24:15,602 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:24:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:24:30,290 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:24:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:24:45,609 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:24:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:25:00,293 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:25:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:25:15,617 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:25:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:25:30,291 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:25:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:25:45,605 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:25:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:26:00,302 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:26:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:26:15,611 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:26:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:26:30,297 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:26:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:26:45,615 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:26:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:27:00,300 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:27:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:27:15,616 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:27:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:27:30,297 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:27:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:27:45,614 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:27:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:28:00,300 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:28:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:28:15,607 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:28:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:28:30,298 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:28:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:28:45,611 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:28:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:29:00,298 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:29:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:29:15,607 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:29:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:29:30,296 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:29:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:29:45,605 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:29:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:30:00,290 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:30:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:30:15,609 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:30:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:30:30,291 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:30:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:30:45,606 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:30:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:31:00,302 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:31:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:31:15,600 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:31:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:31:30,293 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:31:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:31:45,598 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:31:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:32:00,303 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:32:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:32:15,606 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:32:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:32:30,294 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:32:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:32:45,617 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:32:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:33:00,301 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:33:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:33:15,609 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:33:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:33:30,299 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:33:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:33:45,608 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:33:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:34:00,296 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:34:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:34:15,612 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:34:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:34:30,302 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:34:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:34:45,614 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:34:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:35:00,290 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:35:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:35:15,605 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:35:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:35:30,298 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:35:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:35:45,605 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:35:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:36:00,293 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:36:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:36:15,613 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:36:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:36:30,299 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:36:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:36:45,613 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:36:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:37:00,299 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:37:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:37:15,607 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:37:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:37:30,310 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:37:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:37:45,603 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:37:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:38:00,292 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:38:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:38:15,609 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:38:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:38:30,295 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:38:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:38:45,611 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:38:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:39:00,290 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:39:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:39:15,611 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:39:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:39:30,300 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:39:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:39:45,606 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:39:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:40:00,297 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:40:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:40:15,612 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:40:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:40:30,302 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:40:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:40:45,601 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:40:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:41:00,292 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:41:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:41:15,603 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:41:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:41:30,297 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:41:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:41:45,610 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:41:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:42:00,296 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:42:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:42:15,605 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:42:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:42:30,292 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:42:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:42:45,602 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:42:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:43:00,293 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:43:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:43:15,612 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:43:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:43:30,291 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:43:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:43:45,617 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:43:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:44:00,301 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:44:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:44:15,603 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:44:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:44:30,297 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:44:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:44:45,607 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:44:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:45:00,301 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:45:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:45:15,601 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:45:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:45:30,293 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:45:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:45:45,600 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:45:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:46:00,289 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:46:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:46:15,603 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:46:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:46:30,295 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:46:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:46:45,602 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:46:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:47:00,291 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:47:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:47:15,606 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:47:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:47:30,290 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:47:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:47:45,624 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:47:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:48:00,302 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:48:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:48:15,617 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:48:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:48:30,296 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:48:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:48:45,611 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:48:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:49:00,298 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:49:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:49:15,611 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:49:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:49:30,296 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:49:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:49:45,613 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:49:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:50:00,295 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:50:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:50:15,613 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:50:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:50:30,296 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:50:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:50:45,612 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:50:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:51:00,291 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:51:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:51:15,614 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:51:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:51:30,302 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:51:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:51:45,609 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:51:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:52:00,294 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:52:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:52:15,605 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:52:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:52:30,300 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:52:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:52:45,603 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:52:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:53:00,294 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:53:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:53:15,606 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:53:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:53:30,302 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:53:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:53:45,612 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:53:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:54:00,299 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:54:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:54:15,617 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:54:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:54:30,298 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:54:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:54:45,603 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:54:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:55:00,295 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:55:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:55:15,614 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:55:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:55:30,305 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:55:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:55:45,602 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:55:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:56:00,299 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:56:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:56:15,609 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:56:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:56:30,299 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:56:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:56:45,600 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:56:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:57:00,290 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:57:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:57:15,607 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:57:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:57:30,293 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:57:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:57:45,607 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:57:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:58:00,303 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:58:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:58:15,603 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:58:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:58:30,291 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:58:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:58:45,604 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:58:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:59:00,304 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:59:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:59:15,618 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:59:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:59:30,296 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:59:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-06 23:59:45,612 [INFO] werkzeug: 127.0.0.1 - - [06/May/2026 23:59:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:00:00,299 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:00:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:00:15,613 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:00:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:00:30,302 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:00:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:00:45,613 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:00:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:01:00,289 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:01:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:01:15,604 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:01:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:01:30,294 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:01:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:01:45,608 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:01:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:02:00,293 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:02:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:02:15,603 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:02:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:02:30,289 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:02:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:02:45,602 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:02:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:03:00,301 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:03:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:03:15,614 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:03:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:03:30,290 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:03:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:03:45,603 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:03:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:04:00,303 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:04:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:04:15,602 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:04:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:04:30,289 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:04:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:04:45,614 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:04:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:05:00,293 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:05:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:05:15,606 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:05:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:05:30,291 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:05:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:05:45,602 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:05:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:06:00,300 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:06:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:06:15,614 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:06:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:06:30,291 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:06:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:06:45,608 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:06:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:07:00,303 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:07:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:07:15,616 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:07:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:07:30,297 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:07:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:07:45,601 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:07:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:08:00,302 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:08:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:08:15,604 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:08:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:08:30,295 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:08:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:08:45,606 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:08:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:09:00,291 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:09:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:09:15,616 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:09:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:09:30,303 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:09:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:09:45,602 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:09:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:10:00,303 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:10:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:10:15,607 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:10:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:10:30,302 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:10:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:10:46,273 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:10:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:11:01,283 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:11:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:11:15,967 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:11:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:11:31,280 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:11:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:11:58,968 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:11:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:12:59,276 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:12:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:13:58,972 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:13:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:14:59,282 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:14:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:15:59,276 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:15:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:16:58,975 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:16:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:17:59,279 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:17:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:18:58,980 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:18:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:19:59,276 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:19:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:20:58,976 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:20:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:21:59,283 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:21:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:22:58,977 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:22:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:23:59,278 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:23:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:24:58,978 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:24:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:25:59,288 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:25:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:26:58,967 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:26:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:27:59,283 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:27:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:28:58,980 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:28:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:29:59,286 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:29:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:30:58,976 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:30:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:31:59,275 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:31:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:32:58,968 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:32:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:33:59,279 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:33:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:34:58,975 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:34:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:35:59,275 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:35:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:36:01,310 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:36:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:36:16,284 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:36:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:36:30,970 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:36:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:36:46,279 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:36:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:37:00,972 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:37:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:37:59,289 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:37:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:38:59,281 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:38:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:39:59,289 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:39:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:40:59,281 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:40:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:41:59,282 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:41:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:42:59,281 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:42:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:43:58,972 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:43:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:44:59,279 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:44:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:45:59,282 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:45:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:46:58,980 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:46:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:47:59,283 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:47:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:48:58,978 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:48:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:49:59,283 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:49:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:50:58,969 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:50:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:51:12,545 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:51:12] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:51:15,301 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:51:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:51:31,276 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:51:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:51:45,978 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:51:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:52:01,273 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:52:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:52:15,973 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:52:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:52:31,290 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:52:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:52:58,969 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:52:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:53:59,287 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:53:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:54:58,980 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:54:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:55:47,201 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:55:47] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:56:00,965 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:56:00] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:56:16,289 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:56:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:56:30,978 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:56:30] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:56:46,290 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:56:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:57:23,264 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:57:23] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:57:31,281 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:57:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:57:45,971 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:57:45] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:58:01,293 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:58:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:58:15,967 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:58:15] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:58:20,483 [INFO] sentinel.monitor: Service Google DNS failed (1/3); not yet alerting.
+2026-05-07 00:58:20,488 [INFO] sentinel.monitor: Service Cloudflare DNS failed (1/3); not yet alerting.
+2026-05-07 00:58:59,286 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:58:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 00:59:59,282 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 00:59:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:00:03,255 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:00:03] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:00:16,280 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:00:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:02:11,665 [INFO] sentinel.main: ============================================================
+2026-05-07 01:02:11,665 [INFO] sentinel.main:   Uptime Sentinel starting up
+2026-05-07 01:02:11,666 [INFO] sentinel.main: ============================================================
+2026-05-07 01:02:11,694 [INFO] sentinel.database: Database ready at: uptime_sentinel.db
+2026-05-07 01:02:11,694 [INFO] sentinel.alerts: TelegramChannel initialised (chat_id=7270822304)
+2026-05-07 01:02:11,694 [INFO] sentinel.monitor: ServiceMonitor initialised with 6 service(s), threshold=3, cooldown=300s
+2026-05-07 01:02:11,861 [INFO] sentinel.main: Scheduling checks every 60 seconds for 6 service(s).
+2026-05-07 01:02:15,580 [INFO] sentinel.monitor: Service Test Fail failed (1/3); not yet alerting.
+2026-05-07 01:02:15,830 [INFO] sentinel.main: Flask dashboard running at http://0.0.0.0:5000
+2026-05-07 01:02:15,865 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.68.105:5000
+2026-05-07 01:02:15,865 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-05-07 01:02:16,343 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:02:16] "GET / HTTP/1.1" 200 -
+2026-05-07 01:02:16,366 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:02:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:02:31,670 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:02:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:02:46,359 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:02:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:03:01,675 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:03:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:03:13,543 [INFO] sentinel.monitor: Service Test Fail failed (2/3); not yet alerting.
+2026-05-07 01:03:16,358 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:03:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:03:31,669 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:03:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:03:46,361 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:03:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:04:01,669 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:04:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:04:16,364 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:04:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:04:19,749 [INFO] sentinel.alerts: Alert dispatched via TelegramChannel: DOWN [Test Fail]
+2026-05-07 01:04:19,770 [INFO] sentinel.monitor: Service Cloudflare DNS failed (1/3); not yet alerting.
+2026-05-07 01:04:19,781 [INFO] sentinel.monitor: Service Google DNS failed (1/3); not yet alerting.
+2026-05-07 01:04:31,669 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:04:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:04:46,362 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:04:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:05:01,675 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:05:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:05:16,357 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:05:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:05:20,617 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 239s remaining)
+2026-05-07 01:05:31,674 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:05:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:05:46,356 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:05:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:06:01,681 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:06:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:06:16,367 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:06:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:06:21,467 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 178s remaining)
+2026-05-07 01:06:31,671 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:06:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:06:46,367 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:06:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:07:01,673 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:07:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:07:16,366 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:07:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:07:22,334 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 117s remaining)
+2026-05-07 01:07:31,672 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:07:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:07:46,363 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:07:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:08:01,678 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:08:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:08:16,371 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:08:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:08:23,220 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 56s remaining)
+2026-05-07 01:08:31,669 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:08:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:08:46,364 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:08:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:09:01,685 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:09:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:09:16,367 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:09:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:09:26,837 [INFO] sentinel.alerts: Alert dispatched via TelegramChannel: DOWN [Test Fail]
+2026-05-07 01:09:31,681 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:09:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:09:46,366 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:09:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:10:01,678 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:10:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:10:16,370 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:10:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:10:27,675 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 239s remaining)
+2026-05-07 01:10:31,668 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:10:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:10:46,371 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:10:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:11:01,679 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:11:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:11:16,367 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:11:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:11:28,544 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 178s remaining)
+2026-05-07 01:11:31,677 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:11:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:11:46,364 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:11:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:12:01,671 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:12:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:12:16,357 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:12:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:12:29,397 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 117s remaining)
+2026-05-07 01:12:31,673 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:12:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:12:46,672 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:12:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:13:01,361 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:13:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:13:16,681 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:13:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:13:30,261 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 56s remaining)
+2026-05-07 01:13:31,369 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:13:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:13:46,679 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:13:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:14:01,361 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:14:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:14:16,678 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:14:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:14:32,343 [INFO] sentinel.alerts: Alert dispatched via TelegramChannel: DOWN [Test Fail]
+2026-05-07 01:14:32,362 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:14:32] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:14:46,678 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:14:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:15:01,362 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:15:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:15:16,670 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:15:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:15:31,364 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:15:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:15:33,179 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 239s remaining)
+2026-05-07 01:15:46,678 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:15:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:16:01,358 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:16:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:16:16,683 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:16:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:16:31,364 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:16:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:16:34,076 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 178s remaining)
+2026-05-07 01:16:46,670 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:16:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:17:01,362 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:17:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:17:16,668 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:17:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:17:31,360 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:17:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:17:34,939 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 117s remaining)
+2026-05-07 01:17:46,671 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:17:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:18:01,365 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:18:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:18:16,671 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:18:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:18:31,364 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:18:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:18:35,825 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 56s remaining)
+2026-05-07 01:18:46,671 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:18:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:19:01,376 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:19:01] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:19:16,675 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:19:16] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:19:31,360 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:19:31] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:19:38,936 [INFO] sentinel.alerts: Alert dispatched via TelegramChannel: DOWN [Test Fail]
+2026-05-07 01:19:46,678 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:19:46] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:19:50,861 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:19:50] "GET / HTTP/1.1" 200 -
+2026-05-07 01:19:51,168 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:19:51] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:20:06,203 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:20:06] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:20:21,196 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:20:21] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:20:35,882 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:20:35] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:20:39,827 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 239s remaining)
+2026-05-07 01:20:51,201 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:20:51] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:21:05,880 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:21:05] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:21:21,285 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:21:21] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:21:35,973 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:21:35] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:21:41,215 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 177s remaining)
+2026-05-07 01:21:51,286 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:21:51] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:22:05,978 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:22:05] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:22:42,139 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 116s remaining)
+2026-05-07 01:22:59,275 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:22:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:23:43,052 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 55s remaining)
+2026-05-07 01:23:58,967 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:23:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:24:45,157 [INFO] sentinel.alerts: Alert dispatched via TelegramChannel: DOWN [Test Fail]
+2026-05-07 01:24:59,281 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:24:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:25:46,032 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 239s remaining)
+2026-05-07 01:25:58,978 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:25:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:26:46,929 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 178s remaining)
+2026-05-07 01:26:59,288 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:26:59] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:27:47,941 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 117s remaining)
+2026-05-07 01:27:58,967 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:27:58] "GET /api/status HTTP/1.1" 200 -
+2026-05-07 01:28:48,877 [INFO] sentinel.monitor: Alert suppressed for Test Fail (cooldown active, 56s remaining)
+2026-05-07 01:28:59,282 [INFO] werkzeug: 127.0.0.1 - - [07/May/2026 01:28:59] "GET /api/status HTTP/1.1" 200 -

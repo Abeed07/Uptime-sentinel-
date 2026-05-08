@@ -1,0 +1,16 @@
+# Uptime Sentinel — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core ──────────────────────────────────────────────
+requests==2.31.0          # HTTP checks
+schedule==1.2.1           # Lightweight cron-style scheduler
+ping3==4.0.4              # ICMP ping (requires root/admin for raw sockets)
+
+# ── Optional: Terminal UI ──────────────────────────────
+rich==13.7.0              # Beautiful CLI tables (gracefully falls back if missing)
+
+# ── Optional: Web Dashboard ────────────────────────────
+flask==3.0.2              # Minimal web dashboard (disable in config if not needed)
+
+# ── Already in stdlib (no install needed) ─────────────
+# sqlite3, threading, logging, socket, json, signal, time, pathlib
